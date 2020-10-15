@@ -1,1 +1,2 @@
 En principio, toda documentación propia del grupo de trabajo relacionada con, al menos, actas, queda gestada a través de la carpeta compartida de OneDrive, donde los miembros del equipo tienen permiso de edición, e Ismael Caballero tiene permiso de lectura, a través de sus correos electrónicos de la Universidad de Castilla-La Mancha.
+[CARPETA COMPARTIDA ONEDRIVE](https://pruebasaluuclm-my.sharepoint.com/:f:/r/personal/sergio_jimenez16_alu_uclm_es/Documents/BC.03%20IngSoftw2?csf=1&web=1&e=VcH1Rg)
