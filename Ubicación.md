@@ -1,0 +1,2 @@
+La ubicación del OneDrive se encuentra en el siguiente enlace:
+[Carpeta Compartida OneDrive](https://pruebasaluuclm-my.sharepoint.com/:f:/r/personal/sergio_jimenez16_alu_uclm_es/Documents/BC.03%20IngSoftw2?csf=1&web=1&e=VcH1Rg)
