@@ -1,1 +1,0 @@
-[Planificación](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/sergio_jimenez16_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7BD8CEA02C-E082-4679-9D02-F00BDE473C9B%7D&file=Documentacion.docx&action=default&mobileredirect=true)
