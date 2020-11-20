@@ -1,1 +1,1 @@
-Welcome to the BC.03-IngSoftw2-UCLM wiki!
+¿Qué encontramos en esta Wiki?
