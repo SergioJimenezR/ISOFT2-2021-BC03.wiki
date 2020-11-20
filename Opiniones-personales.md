@@ -1,4 +1,4 @@
-'David González Bermúdez (Coordinador)'
+´David González Bermúdez (Coordinador)´
 
 
 'Sergio Jiménez Roncero (Secretario)'
