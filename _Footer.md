@@ -1,1 +1,0 @@
-Equipo BC03
