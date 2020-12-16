@@ -25,3 +25,21 @@ He aprendido a usar JUnit:
 - He aprendido el Proceso Unificado de Desarrollo combinado con reuniones propias de una metodología ágil (bastante útil).
 - He aprendido a realizar testing (útil).
 - He aprendido gestión de calidad, configuración y mantenimiento (útil).
+
+
+***
+
+# Lucas Gutiérrez Durán
+Durante esta práctica he podido mejorar mi faceta de analista y de implementador. Además he aprendido más acerca de mis compañeros y de como enfrentarme a problemas, del tipo discusión, que pueden surgir durante el trabajo en equipo.
+
+## Competencias adquiridas
+- Uso de git por medio del IDE Eclipse
+- Trabajar siguiendo la metodología de desarrollo PUD (Proceso Unificado de Desarrollo)
+- Empleo de JUnit y el uso del plugin de Eclipse MoreUnit
+- Recordar conceptos sobre Bases de Datos
+- Recordar conceptos aprendidos en Ingeniería del Software 1 como:
+  - Elaboración de diagramas
+  - Fases de desarrollo como análisis, diseño, etc.
+  - Manejo de Visual Paradigm
+- Desarrollar un proyecto Java usando módulos Maven
+- Mejorar mis conocimientos acerca del lenguaje de Java
