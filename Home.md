@@ -27,6 +27,7 @@ En esta Wiki podemos encontrar un claro detalle de todo lo realizado a lo largo 
 ### [1. Diario de grupo](https://github.com/SergioJimenezR/ISOFT2-2021-BC03/wiki/1.-Diario-de-grupo)
 
 Este apartado trata de incluir un resumen de todo aquel detalle acontecido en el proyecto, ordenado temporalmente, incluyendo detalles de acontecimientos, actas, decisiones importantes, acontecimiento de problemas y debates de la solventación, realización de tareas, cumplimiento de fechas, roles asignados, etcétera.
+
 Página cumplimentada por Sergio Jiménez.
 
 ### [2. Actas de reunión](https://github.com/SergioJimenezR/ISOFT2-2021-BC03/wiki/2.-Actas-de-reuni%C3%B3n)
