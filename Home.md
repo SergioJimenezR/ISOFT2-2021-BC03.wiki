@@ -18,7 +18,7 @@ Los desarrolladores de software que formamos este equipo de trabajo BC03, ordena
 - Sergio Molina López, y
 - Beatriz Muñoz Vicioso.
 
-Como clientes, figuran Ismael Caballero Muñoz-Reja y Andrés Carretero Sosa.
+Como clientes, y a la vez como jefe, figuran Ismael Caballero Muñoz-Reja y Andrés Carretero Sosa (profesores de la asignatura).
 
 ***
 
