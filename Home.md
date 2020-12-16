@@ -10,13 +10,15 @@ He [aquí](https://pruebasaluuclm-my.sharepoint.com/:f:/r/personal/sergio_jimene
 
 ## ¿Quiénes somos?
 
-Los integrantes que formamos este equipo de trabajo BC03, ordenados alfabéticamente, somos los que se nombran a continuación con orgullo de las capacidades desempeñadas:
+Los desarrolladores de software que formamos este equipo de trabajo BC03, ordenados alfabéticamente, somos los que se nombran a continuación con orgullo de las capacidades desempeñadas:
 - David González Bermúdez, ostentando el cargo de Coordinador de grupo,
 - Lucas Gutiérrez Durán,
 - Sergio Jiménez Roncero, ostentando el cargo de Secretario de grupo,
 - José Miguel Martínez Malonda,
 - Sergio Molina López, y
 - Beatriz Muñoz Vicioso.
+
+Como clientes, figuran Ismael Caballero Muñoz-Reja y Andrés Carretero Sosa.
 
 ***
 
