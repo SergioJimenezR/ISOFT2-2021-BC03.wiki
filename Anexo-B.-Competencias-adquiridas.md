@@ -1,1 +1,27 @@
-[...]
+# David González Bermúdez
+A lo largo de la realización de esta práctica he mejorado mis habilidades personales para liderar y organizar a un equipo, junto con la mejora de mi habilidad para detectar las fortalezas de los integrantes de mi equipo. 
+
+## Competencias tecnológicas aprendidas
+He aprendido a desenvolverme en git:
+- He aprendido a manejar la wiki (poco útil).
+- He aprendido a organizar un proyecto mediante issues y tareas (bastante útil).
+- He aprendido a manejar los pull requests, merge y correción de inconsistencias (muy útil).
+- He aprendido a revertir un merge (bastante útil).
+- He aprendido a usar git desde eclipse (muy útil).
+- Debido a que hay acciones que no se permiten desde GitHub he aprendido a manejar un poco git en consola (bastante útil).
+- He aprendido el sistema de commit y branching de git (esencial).
+
+He aprendido a manejar maven:
+- He aprendido a realizar proyectos multimódulo (poco útil).
+- He aprendido empaquetado con maven y a usar unos módulos en otros (bastante útil).
+- He aprendido como automatizar generación de documentación de testing y mantenimiento (muy útil).
+
+He aprendido a usar JUnit:
+- He aprendido a realizar testear y visualizar cobertura y posibles errores (bastante útil).
+
+## Competencias teóricas
+- He aprendido a realizar planificaciones secuenciales (nada útil).
+- He aprendido a realizar planificaciones con un alto solapamiento (muy útil).
+- He aprendido el Proceso Unificado de Desarrollo combinado con reuniones propias de una metodología ágil (bastante útil).
+- He aprendido a realizar testing (útil).
+- He aprendido gestión de calidad, configuración y mantenimiento (útil).
