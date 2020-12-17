@@ -1,2 +1,1 @@
-[...]
-Ideas: Generar JAR ejecutable. Situar también una breve explicación o resumen del manual de usuario en el README.
+Manual de Usuario v1.0.0 - [Abrir](https://pruebasaluuclm-my.sharepoint.com/personal/sergio_jimenez16_alu_uclm_es/_layouts/15/onedrive.aspx?FolderCTID=0x0120002AFF97AFC7FD9947AF46CC31CF2A39A3&id=%2Fpersonal%2Fsergio%5Fjimenez16%5Falu%5Fuclm%5Fes%2FDocuments%2FISOFT2%2D2021%2DBC03%2F05%2E%20Manual%20de%20Usuario%2FManual%20de%20Usuario%20v1%2E0%2E0%2Epdf&parent=%2Fpersonal%2Fsergio%5Fjimenez16%5Falu%5Fuclm%5Fes%2FDocuments%2FISOFT2%2D2021%2DBC03%2F05%2E%20Manual%20de%20Usuario)
