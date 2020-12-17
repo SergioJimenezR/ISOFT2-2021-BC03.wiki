@@ -37,4 +37,8 @@ Una pega que encuentro es que, por el ritmo que llevaba el grupo, nos hemos enco
 
 ### Beatriz Muñoz Vicioso
 
-[...]
+Primero que nada quiero agradecer a mi equipo por su arduo trabajo, destacar los papeles de David González y de Sergio Jiménez, ambos han sido cruciales para realizar la práctica. 
+Creo que me ha tocado un buen equipo que aunque hubiera roces de vez en cuando por las distintas opiniones, han sabido ser profesionales y dejar a un lado los roces y trabajar codo con codo.
+
+Sobre mi opinión de la práctica, creo que me hubiera gustado poder proponer alguna aplicación que yo ya tenía pensada, pero reconozco que el habernos dado un enunciado común nos ha evitado tal vez algún que otro dolor de cabeza. 
+Por otro lado, creo que como está planteada la asignatura es un poco difícil de poder avanzar a buen ritmo, porque algunas veces hemos tenido que esperar a la explicación de alguna cosa en concreto para poder avanzar con el proyecto. Concuerdo con mis compañeros de equipo, sobre visualizar primero los contenidos necesarios para realizar la práctica, y después realizar la práctica.
