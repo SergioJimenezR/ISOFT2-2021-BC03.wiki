@@ -43,3 +43,15 @@ Durante esta práctica he podido mejorar mi faceta de analista y de implementado
   - Manejo de Visual Paradigm
 - Desarrollar un proyecto Java usando módulos Maven
 - Mejorar mis conocimientos acerca del lenguaje de Java
+
+# Beatriz Muñoz Vicioso
+
+Durante la realización de esta práctica he podido mejorar mis niveles tanto a nivel de analista, como de implementadora. He aprendido a trabajar en equipo, donde cada uno daba su punto de vista para hacer una realización óptima del proyecto.
+
+## Competencias adquiridas
+- Uso de git por medio del IDE de Eclipse
+- Uso de git por medio de la versión web.
+- Trabajar con JUnit
+- Trabajar siguiendo la metodología de desarrollo PUD
+- Aplicar los conocimientos adquiridos en la asignatura de Ingeniería del Software 1, tanto en la realización de los diagramas en Visual Parading, como aplicar las fases de desarrollo (análisis, diseño...)
+- Aplicar y mejorar mis conocimientos sobre implementación en lenguaje Java.
