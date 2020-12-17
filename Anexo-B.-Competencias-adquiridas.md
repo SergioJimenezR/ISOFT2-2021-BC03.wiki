@@ -55,3 +55,4 @@ Durante la realización de esta práctica he podido mejorar mis niveles tanto a 
 - Trabajar siguiendo la metodología de desarrollo PUD
 - Aplicar los conocimientos adquiridos en la asignatura de Ingeniería del Software 1, tanto en la realización de los diagramas en Visual Parading, como aplicar las fases de desarrollo (análisis, diseño...)
 - Aplicar y mejorar mis conocimientos sobre implementación en lenguaje Java.
+- Desarrollar un proyecto en Java con módulos Maven.
