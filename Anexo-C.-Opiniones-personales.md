@@ -32,6 +32,7 @@ Una pega que encuentro es que, por el ritmo que llevaba el grupo, nos hemos enco
 ### Sergio Molina López
 
 Hemos sido un buen equipo de trabajo y nos pusimos cuánto antes a realizar la práctica algo que nos ha servido de mucho para que nos diera tiempo a realizar todas nuestras tareas a tiempo. Es destacable el trabajo de David como coordinador y como la persona principal encargada en todo el uso de Maven de manera que se implicaba en resolver todos los problemas; también destaca el trabajo como secretario de Sergio Jiménez.
+
 Pienso que deberíamos de haber empezado las prácticas una semana más tarde para poder haber dado todo el contenido en teoría para poder realizar la práctica ya que nos hemos quedado en un momento pillados porque no podíamos continuar con lo demás al no haberlo dado; y teniendo más asignaturas, nos gustaría tener libertad completa para poder elegir cuándo hacer algo sin depender de una fecha en la que se dará un temario donde podremos estas más agobiados con otras cosas.
 
 Es verdad que la práctica lleva bastante tiempo, aunque nos digan que se dedica un cierto tiempo a la semana. Pero hemos tratado de ser perfeccionistas lo que nos ha llevado a echar más horas a la hora de revisar muchas cosas muchas veces y tratar de hacerlo lo mejor que se pueda, al fin y al cabo, este será nuestro oficio y cuanto más aprendamos, mejor.
