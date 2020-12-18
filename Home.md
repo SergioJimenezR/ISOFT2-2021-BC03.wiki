@@ -80,7 +80,7 @@ Página cumplimentada por David González.
 
 ### [7. Gestión de Mantenimiento](https://github.com/SergioJimenezR/ISOFT2-2021-BC03/wiki/7.-Gesti%C3%B3n-de-Mantenimiento)
 
-[...]
+Apartado donde vamos a encontrar la forma en que hemos llevado a cabo el mantenimiento del software de forma que se han analizado errores y mejoras, implementando aquellas que sean viables y se tarden poco o aquellas que sean verdaderamente importantes independientemente del tiempo.
 
 ### [8. Gestión de Testing](https://github.com/SergioJimenezR/ISOFT2-2021-BC03/wiki/8.-Gesti%C3%B3n-de-Testing)
 
