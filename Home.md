@@ -34,7 +34,7 @@ Página cumplimentada por Sergio Jiménez.
 
 ### [2. Actas de reunión](https://github.com/SergioJimenezR/ISOFT2-2021-BC03/wiki/2.-Actas-de-reuni%C3%B3n)
 
-[...]
+En este apartado encontramos todas las actas de todas las reuniones que hemos tenido como equipo para planificarnos y asignarnos tarea. Podemos observar nuestra evolución desde el principio al final.
 
 Página cumplimentada por Sergio Molina.
 
