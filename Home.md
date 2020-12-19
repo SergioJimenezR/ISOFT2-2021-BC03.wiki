@@ -20,6 +20,8 @@ Los desarrolladores de software que formamos este equipo de trabajo BC03, ordena
 
 Como clientes, y a la vez como jefe, figuran Ismael Caballero Muñoz-Reja y Andrés Carretero Sosa (profesores de la asignatura).
 
+La fecha límite solicitada por el cliente para la realización de la Release final versión 1.0.0, es, Miércoles, 23 de diciembre de 2020.
+
 ***
 
 ## ¿Qué encontrarás en esta Wiki?
