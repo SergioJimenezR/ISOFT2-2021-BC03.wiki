@@ -68,3 +68,5 @@ A lo largo del proyecto he aprendido mucho acerca de GitHub con git y más plugi
 - Saberme manejar mejor con una base de datos al utilizar sentencias SQL para la introducción actualización y eliminación de valores en las tablas.
 - Desarrollar un proyecto en Java con módulos Maven, algo que nunca habíamos realizado y nos ha servido para poder estructurar el proyeccto de forma más funcional y poder realizar los plugins que nos ayudarán a establecer si nuestro código es bueno (y nuestro proyecto).
 - Además de entender el funcionamiento de plugins como Jaccoco, PMD...
+
+# Jose Miguel Martínez Malonda
