@@ -44,6 +44,8 @@ Durante esta práctica he podido mejorar mi faceta de analista y de implementado
 - Desarrollar un proyecto Java usando módulos Maven
 - Mejorar mis conocimientos acerca del lenguaje de Java
 
+***
+
 # Beatriz Muñoz Vicioso
 
 Durante la realización de esta práctica he podido mejorar mis niveles tanto a nivel de analista, como de implementadora. He aprendido a trabajar en equipo, donde cada uno daba su punto de vista para hacer una realización óptima del proyecto.
@@ -57,6 +59,8 @@ Durante la realización de esta práctica he podido mejorar mis niveles tanto a 
 - Aplicar y mejorar mis conocimientos sobre implementación en lenguaje Java.
 - Desarrollar un proyecto en Java con módulos Maven.
 
+***
+
 # Sergio Molina López
 A lo largo del proyecto he aprendido mucho acerca de GitHub con git y más plugins que tendré que implementar en mi futuro para la realización de algún proyecto. Además, he aprendido de mis compañeros y a trabajar mejor en equipo.
 ## Competencias adquiridas
@@ -69,4 +73,25 @@ A lo largo del proyecto he aprendido mucho acerca de GitHub con git y más plugi
 - Desarrollar un proyecto en Java con módulos Maven, algo que nunca habíamos realizado y nos ha servido para poder estructurar el proyeccto de forma más funcional y poder realizar los plugins que nos ayudarán a establecer si nuestro código es bueno (y nuestro proyecto).
 - Además de entender el funcionamiento de plugins como Jaccoco, PMD...
 
+***
+
 # Jose Miguel Martínez Malonda
+
+[...]
+
+***
+
+# Sergio Jiménez Roncero
+
+En lo referente a enunciar las competendias adquiridas que considero haber desarrollado durante el transcurso del proyecto, considero las siguientes:
+### Competencias adquiridas
+- Creo que en general, todo el equipo, hemos aprendido verdaderamente en nuestras propias carnes desde dentro cómo se lleva a cabo exactamente la metodología de desarrollo del Proceso Unificado de Desarrollo, según un ciclo de vida Iterativo Incremental, tratando de que nos involucrásemos todos en todas las disciplinas, que creo que es realmente como se aprende para poder conocer todas las visiones.
+- Nos hemos encontrado con algunos problemas de cara al desarrollo, que no contemplábamos, como son los casos de dependencias cruzadas, y que en parte nos ha supuesto algunos retos, que como equipo hemos sabido desempeñar.
+- Hemos aprendido a defendernos con respecto a los Módulos de Maven y su gestión de plugins configurados en los pom de gran utilidad en algunos aspectos, llegando a generar informes automáticos de gran utilidad para el testing y mantenimiento del proyecto, con herramientas como JaCoCo.
+- Como equipo hemos aprendido a llevar a cabo un testing duro con un grado de cobertura alto, con ayuda de JUnit, aprendiendo a usar los respectivos Assert.
+- Además, para llevar a cabo un sistema de control de versiones hemos usado la herramienta de Git, integrada en el IDE de Eclipse, y también usada en GitHub. Este proyecto ha supuesto el primer gran encuentro de nosotros con respecto al uso de esta gran herramienta, que nos ha ayudado a conocer y a dominar en gran medida. Considero que el uso de la comunicación mediante las Issues, Tablero Kanban y de las manifestaciones en la Wiki han ayudado a trazar todo el progreso que hemos llevado a cabo, para adquirir un control total y conciencia de la situación activa del proyecto.
+- Hemos tenido que tomar distintas perspectivas en cuanto a decisiones grandes en el proyecto, véase las dependencias cruzadas, o cambios grandes en la planificación.
+- Personalmente me autopropuse, antes de que se nos otorgase la base de datos por parte del profesorado, montar mi propia base de datos en MySQL Server, abrir los puertos y manejarla desde Java con JDBC mysql-connectorJ, logrando hacerle funcionar y "rompiendo muros/miedos".
+- Además, hemos fortalecido conocimientos de asignaturas previas como Ingeniería del Software 1 y Bases de Datos, al momento de involucrarnos de nuevo tras unos meses en la creación de diagramas de UML, y en el uso de sentencias MySQL en la Base de Datos.
+- Hemos logrado desenvolvernos como equipo para llevar a cabo todas las iteraciones al completo con tiempo más que suficiente, lo que demuestra haber mejorado, además de en las habilidades técnicas, también en las soft skills en general en el equipo, como son trabajo en equipo, organización, liderazgo, gestión de los tiempos, etc.
+- A nivel personal, de cara al rol de Secretario de grupo, creo que he mejorado en consideración al haber tenido que relatar todo lo sucedido en las reuniones, con el mayor nivel de detalle posible.
