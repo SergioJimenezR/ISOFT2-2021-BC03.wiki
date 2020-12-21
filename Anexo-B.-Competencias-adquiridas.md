@@ -95,4 +95,5 @@ En lo referente a enunciar las competendias adquiridas que considero haber desar
 - Además, hemos fortalecido conocimientos de asignaturas previas como Ingeniería del Software 1 y Bases de Datos, al momento de involucrarnos de nuevo tras unos meses en la creación de diagramas de UML, y en el uso de sentencias MySQL en la Base de Datos.
 - Hemos logrado desenvolvernos como equipo para llevar a cabo todas las iteraciones al completo con tiempo más que suficiente, lo que demuestra haber mejorado, además de en las habilidades técnicas, también en las soft skills en general en el equipo, como son trabajo en equipo, organización, liderazgo, gestión de los tiempos, etc.
 - Hemos aplicado las cuestiones teórico-prácticas de la asignatura, en lo referido a las distintas Calidades, Gestiones y en general normas ISO, demostrándolo con creces en la Wiki.
+- (Se ha argumentado el detalle de la aplicación del Semantic Versioning en la Gestión de Configuración).
 - A nivel personal, de cara al rol de Secretario de grupo, creo que he mejorado en consideración al haber tenido que relatar todo lo sucedido en las reuniones, con el mayor nivel de detalle posible.
