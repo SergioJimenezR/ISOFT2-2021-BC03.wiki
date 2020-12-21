@@ -77,7 +77,11 @@ A lo largo del proyecto he aprendido mucho acerca de GitHub con git y más plugi
 
 # Jose Miguel Martínez Malonda
 
-[...]
+El proyecto me ha servido para aterrizar un poco la idea de lo que es el desarrollo de software siguiendo planificación y una metodología, y utilizando herramientas de gestión de la configuración. 
+## Competencias adquiridas
+- Aproximación al uso de Maven, programando sobre los módulos. En cuanto a su configuración, no la he realizado.
+- En cuanto al testting, no he realizado ninguna prueba sobre el proyecto ya que mis tareas han consistido principalmente en la implementación, diseño y análisis.
+- Uso de Git, el cual ha sido un descubrimiento que utilizo ya en todos los proyectos.
 
 ***
 
