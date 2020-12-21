@@ -19,7 +19,17 @@ Una pega que encuentro es que, por el ritmo que llevaba el grupo, nos hemos enco
 
 ### Sergio Jiménez Roncero (Secretario)
 
-[...]
+En relación al tiempo, como bien comentan mis compañeros, un gran acierto que hemos tenido como equipo ha sido ponernos a trabajar en el proyecto desde el primer día, con una buena disciplina, llevando a cabo un control prácticamente semanal de todo lo que se iba haciendo, para ello realizando reuniones debidamente y asignando tareas a realizar de manera flexible, permitiéndonos la licencia de tomarnos el proyecto con gran tranquilidad a largo plazo, y sin tener que correr en ningún momento, minimizando el estrés que pudiera ocasionarse al tratarse de un proyecto mediano. Me enorgullezco de esta buena coordinación y buen consenso que hemos tenido como equipo durante las reuniones.
+
+El tiempo de desarrollo del proyecto (2 meses) permite un primer acercamiento al aprendizaje de las tecnologías usadas buenamente considerable. Reconozco que en parte se nos ha dejado algo desamparados en bastantes detalles del transcurso de los laboratorios. Hay que saber verle el punto positivo a las cosas, dicho hecho ha mejorado nuestra autonomía y capacidad de desempeño propias.
+
+En relación a mi opinión sobre el laboratorio, considero totalmente que se pueden adquirir las competencias previstas perfectamente, y además con tranquilidad tal como he explicado en el anterior párrafo. Creo que esta configuración del laboratorio resulta beneficiosa para que nos adentremos más en las disciplinas de testing y fase de transición, más que en otros detalles de caracter empresarial de otras configuraciones.
+
+En relación al proyecto, creo que resulta aliviador que la especificación de requisitos se otorgue por parte del profesorado, al no tener que actuar nosotros también como clientes. Creo que lo pesado que se pueda llegar a hacer el transcurso del proyecto depende directamente de cómo se lo tome el propio equipo (además de depender también, obviamente, de la propia carga del proyecto), porque si el equipo se lo toma con organización, disciplina, perseverancia, buen hacer, puede no llegar a ser tan pesado como en casos contrarios. Es recalcable también que el proyecto es mediano en cuanto a su tamaño, pero que creo que se adecúa correctamente al nivel de dificultad y exigencia del quinto cuatrimestre del Grado, para que podamos llegar a conocer las tecnologías previstas.
+
+En relación al transcurso del proyecto y al equipo, hemos logrado desenvolvernos para llevar a cabo con paciencia todas las disciplinas de las iteraciones del PUD de la mejor forma que hemos sabido, completando el producto que se nos requería por parte del cliente, además de adquirir las competencias previstas, tal como lo explicamos en el Anexo B, sobretodo de Maven, entre otros aspectos de Gestiones y cumplimentación de normas ISO, tal como se demuestra en las sucesivas páginas de la Wiki.
+
+Quiero agradecer personalmente al equipo por su grandísimo buen hacer y actitud durante todo el proyecto, pese a algún rifirrafe solventado como es natural, por la buenísima organización que hemos tenido y lo bien que hemos ido llevando a cabo los microobjetivos, cada uno aportando nuestros fuertes. Además, quiero agradecer a los profesores de la asignatura por habernos ayudado en algunos problemas técnicos cuando lo necesitábamos, y especialmente a David González por haber sido el integrante que se ha encargado de la disposición de los plugins de Maven, con éxito, lo cual considero totalmente necesario ese aspecto en el proyecto, para el uso de dichas herramientas.
 
 ***
 
