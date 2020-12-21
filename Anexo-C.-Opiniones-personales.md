@@ -35,7 +35,13 @@ Quiero agradecer personalmente al equipo por su grandísimo buen hacer y actitud
 
 ### José Miguel Martínez Malonda
 
-[...]
+En el proyecto hemos aprendido a utilizar herramientas muy potentes, como git, Maven y JUnit. También hemos utilizado por primera vez una metodoogía de desarrollo. Pero además de todo esto, lo que me llevo del proyecto es la experiencia de trabajar en equipo. Todos hemos tenido muchos proyectos en los que se trabajaba en equipo, pero ninguno de ellos tenia tantas posibilidades en la forma de desarrollarlos. Cada uno tenía una visión de lo que debería ser, y al principio, siendo un proyecto tan importante dentro de la nota de la asignatura, era difícil dejar de lado lo que uno cree. Así que aprender a entender lo que hay en la cabeza de otra persona, y poner por delante el proyecto a las convicciones personales es algo que he visto imprescindible.
+
+El proyecto ha ido ganando velocidad a medida que avanzabamos. Al principio la idea del proyecto era muy abstracta, todos estabamos lejos el uno del otro en cuanto a la idea de la resolución. Pero tras el diseño y la implementación de la primera iteración, fue un paso enorme hacia el estado de pensar parecido. Las iteraciones más dificiles creo que han sido la primera y la última. En la primera por aterrizar las ideas y la última, por las dependencias que se generan en las anteriores iteraciones, y que se deben solucionar sin alterar el trabajo terminado.
+
+En cuanto a las dificultades encontradas, todas tienen que ver con Git y Maven. Al principio era fácil generar conflictos en Git, al final seguía siendo fácil, pero menos. Y con Maven , las dependencias entre módulos eran un factor que nos limitaba mucho la libertad en la implementación.
+
+En general estoy contento con el resultado. No ha sido una práctica fácil, pero nos ha dado una pequeña dosis de realidad así que merece mucho la pena. Mis compañeros han estado siempre disponibles y han afrontado las dificultades del proyecto. La dificultad pienso que estaba en lo nuevo, sobre todo en Maven, Git y JUnit. Así que quiero agradecer al coordinador David González, la pelea con Maven hasta conseguir el "BUILD SUCCESFULL", a los que han realizado testting, Lucas Gutiérrez, Bea Muñoz y Sergio Molina, por conseguir el nivel de cobertura establecido y al secretario, Sergio Jimenez, por haber sido un apoyo en diferentes partes del proyecto, el objetivo Maven, Git y MySQL. Y en general, agradezco a todos su trabajo en las disciplinas de cada iteración.
 
 ***
 
