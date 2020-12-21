@@ -3,6 +3,8 @@ A lo largo de esta práctica hemos aprendido cosas realmente útiles como ya he 
 
 Por otra parte el tema de planificación creo que se debería de dar antes incluso usando alguna clase de laboratorio si es necesario, ya que, empezar un proyecto con una planificación deficiente debido a no haber visto en teoría como se realizan es un gran error.
 
+Respecto a mis compañeros de equipo todos han trabajado bastante bien sin contar algunos fallitos como algunos commit en ramas incorrectas o hacer un merge sin permiso. Cabe destacar la labor del secretario a la hora de documentar las actas, diario de grupo y apoyarme en mi labor de coordinador. También cabe destacar el manual de usuario realizado por Lucas Gutiérrez Durán
+
 ***
 
 ### Lucas Gutiérrez Durán
